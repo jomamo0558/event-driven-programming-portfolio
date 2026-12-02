@@ -60,4 +60,4 @@ The Week 10 MySQL integration check is separate and requires a configured databa
 This repository organises practical work and supporting explanations for the Event-Driven Programming unit. Before submission, review the activity inventory, run the examples in your own environment, complete personal self-assessment prompts and add only authentic observations or screenshots.
 
 **Author:** John Calvins Ogola Omamo  
-**License:** ISC License — Copyright (c) 2026 John Calvins Ogola Omamo
+**License:** [ISC License](LICENSE) — Copyright (c) 2026 John Calvins Ogola Omamo
