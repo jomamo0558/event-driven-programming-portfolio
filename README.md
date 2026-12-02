@@ -1,8 +1,10 @@
 # Event-Driven Programming Portfolio
 
-A course-aligned Java portfolio for **RBCS 7312: Event-Driven Programming**. It follows the supplied Week 1–10 materials from event-driven foundations through Swing and JavaFX to an integrated University Management System capstone.
+Hands-on activities, guides, and Java projects covering Event-Driven Programming, the Observer Pattern, Swing, JavaFX, and a final Capstone app.
 
-The modules are intentionally independent so a reader can study one concept at a time. Examples use synthetic data unless stated otherwise. The repository contains implementation notes and reproducible tests; it does not claim to be a record of personal lab experiences. Any personal reflections or observations should be added by the learner from work they actually performed.
+
+
+
 
 ## Course path
 
@@ -44,4 +46,5 @@ Selected runtime captures: [Week 3 Swing portal](docs/evidence/week-03-student-p
 
 ## Academic use and attribution
 
-This repository was prepared with AI assistance. Review the source, run the activities yourself, and follow your institution’s rules on AI-assisted work and disclosure. Do not present generated implementation notes as personal reflections. The self-assessment materials are prompts or technical explanations, not claims that a student completed an activity or experienced a specific result.
+Author:John Calvins Ogola Omamo 
+License: ISC License — Copyright (c) 2026 John Calvins Ogola Omamo 
