@@ -1,4 +1,4 @@
-# Event-Driven Programming Portfolio
+8# Event-Driven Programming Portfolio
 
 Hands on activities, guides, and Java projects covering Event-Driven Programming, the Observer Pattern, Swing, JavaFX, and a final Capstone app.
 
@@ -47,4 +47,5 @@ Selected runtime captures: [Week 3 Swing portal](docs/evidence/week-03-student-p
 ## Academic use and attribution
 
 Author:John Calvins Ogola Omamo 
+
 License: ISC License — Copyright (c) 2026 John Calvins Ogola Omamo 
