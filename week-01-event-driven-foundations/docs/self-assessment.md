@@ -31,3 +31,6 @@ Answer these before looking at the check points. These are prompts for a learner
 ## Suggested check points
 
 A satisfactory answer should distinguish the occurrence (event) from its producer (source), the receiver (listener) from the responding code (handler), describe the program-controlled fixed sequence versus reactive dispatch, and explain that `CalculatorMath` returns a value without changing UI state. The module's queue model processes pending items FIFO one at a time; Swing's EDT dispatches GUI work, so blocking it delays interaction and painting. Appropriate examples include the ATM, microwave, traffic signal, game, elevator, smart-home controller, shop, social media and checkout mappings in `event-map.md`. These are reasoning criteria, not a score or certification.
+
+
+For concise technical revision explanations, see the [learner completion guide](../../docs/learner-completion-guide.md). Personal observations and self-assessment responses must still be written by the learner.
