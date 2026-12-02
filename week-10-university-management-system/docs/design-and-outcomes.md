@@ -21,7 +21,7 @@ The Event Queue navigation view demonstrates a bounded FIFO producer–consumer 
 | Outcome | Where it appears | Evidence/activity |
 |---|---|---|
 | LO1 — Explain core EDA principles | FXML, controller, DAO, database utility | View emits action events; controller coordinates; persistence is behind an interface and database utility instead of direct view access. |
-| LO2 — Implement multithreaded producer-consumer | Event Queue view and MainController producer/consumer executors | Producer places messages in bounded BlockingQueue; independent consumer takes them; queue capacity and FIFO order are visible in the event log. |
+| LO2 — Implement multithreaded producer-consumer | Event Queue view, BoundedEventQueue service, its FIFO/capacity unit tests and MainController producer/consumer executors | Producer places messages in bounded BlockingQueue; independent consumer takes them; queue capacity and FIFO order are visible in the event log. |
 | LO3 — Schedule delayed/fixed-rate work | MainController.startHeartbeat() | Scheduled executor updates dashboard via Platform.runLater at a five-second fixed rate, and is shut down on application exit. |
 | LO4 — Event-based component communication | FXML handlers, JavaFX property bindings, Task handlers, producer/consumer queue | Navigation and save are action events; form validation is bound; table values observe model properties; background completion events update status/data; producer and consumer coordinate through the queue. |
 
