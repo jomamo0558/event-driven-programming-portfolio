@@ -32,7 +32,7 @@ public final class EventPitfallsDemo {
             Thread worker = new Thread(() -> {
                 boolean onEdt = SwingUtilities.isEventDispatchThread();
                 SwingUtilities.invokeLater(() -> status.setText(
-                        "Worker thread was not the EDT (" + onEdt + "); UI update safely marshalled to EDT."));
+                        "Worker thread is EDT: " + onEdt + "; UI update safely marshalled to EDT."));
             }, "week1-thread-check");
             worker.setDaemon(true);
             worker.start();
