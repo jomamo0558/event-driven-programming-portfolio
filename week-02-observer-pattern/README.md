@@ -4,10 +4,13 @@ A self-contained, plain-Java portfolio module for implementing a custom Subject/
 
 ## Requirements and run
 
-JDK 17 or later (records and standard Java APIs); no external dependencies, credentials, GUI, or network access. From this folder run `./check.sh`. It compiles production and test sources into a temporary directory, runs assertion-based checks, and executes the console demos. To run the legacy comparison after compiling, use:
+JDK 17 or later (records and standard Java APIs); no external dependencies, credentials, GUI, or network access. From this folder run `./check.sh`. It compiles production and test sources into a temporary directory, runs assertion-based checks, and executes the console demos. To run the legacy comparison separately, compile the module and launch it:
 
 ```sh
-java -cp "$BUILD_DIR/classes" edu.portfolio.week02.comparison.LegacyObserverDemo
+BUILD_DIR=$(mktemp -d)
+find src/main/java src/test/java -name '*.java' -print0 | xargs -0 javac -d "$BUILD_DIR"
+java -cp "$BUILD_DIR" edu.portfolio.week02.comparison.LegacyObserverDemo
+rm -rf "$BUILD_DIR"
 ```
 
 ## Learning route
