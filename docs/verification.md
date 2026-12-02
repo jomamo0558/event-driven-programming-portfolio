@@ -32,7 +32,7 @@ Screenshots were captured from actual Swing/JavaFX processes launched in a virtu
 - Week 3: component/layout showcase and blocking-versus-SwingWorker EDT demonstration; check script compiles all module sources.
 - Week 4: counter and live-search demonstrations.
 - Week 5: mini text editor with unsaved-change and overwrite confirmation.
-- Week 10: integrated bounded FIFO producer–consumer queue view with separate producer and consumer executors.
+- Week 10: integrated bounded FIFO producer–consumer queue view with separate producer and consumer executors, plus unit tests for queue capacity and FIFO order.
 - Portfolio documentation: supplied semester reflection, activity inventory, learner completion guide, updated README/outcome map and expanded weekly instructions.
 
 The latest full-intervention branch revision must pass GitHub Actions before these additions are described as build-verified. CI compilation does not automate the visual behavior of every Swing/JavaFX window. No new screenshots have been fabricated.
