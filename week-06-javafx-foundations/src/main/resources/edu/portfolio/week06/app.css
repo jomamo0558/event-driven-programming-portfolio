@@ -1,0 +1,4 @@
+.page { -fx-background-color: #f6f8fb; -fx-font-family: "System"; }
+.title { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #18324b; }
+.feedback { -fx-text-fill: #14532d; -fx-font-weight: bold; }
+.caption { -fx-font-size: 11px; -fx-text-fill: #526174; }

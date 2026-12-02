@@ -1,0 +1,28 @@
+# Week 10 — University Management System
+
+A JavaFX/Maven capstone applying event-driven design to a small university student registry. It includes FXML navigation, observable JavaFX model properties, bound form validation, asynchronous save/load/count operations, a five-second scheduled dashboard heartbeat, and MySQL persistence behind a DAO interface. Package namespace: `edu.portfolio.week10.university`.
+
+## Run and verify
+
+Requirements: JDK 17+ and Maven 3.8+. The Maven build downloads OpenJFX, MySQL Connector/J, and JUnit on first use.
+
+```sh
+./check.sh                         # automated tests and package build; no database needed
+UNIVERSITY_DEMO=true ./run.sh      # offline, in-memory synthetic demo data
+```
+
+To run against MySQL, copy `.env.example` only as a reference, set the three environment variables in your shell (do not commit local secrets), import the schema, and launch `./run.sh`. Example setup:
+
+```sh
+mysql -u YOUR_LOCAL_USER -p < src/main/resources/db-schema.sql
+export UNIVERSITY_DB_URL='jdbc:mysql://localhost:3306/university_db?serverTimezone=UTC'
+export UNIVERSITY_DB_USER='YOUR_LOCAL_USER'
+export UNIVERSITY_DB_PASSWORD='YOUR_LOCAL_PASSWORD'
+./run.sh
+```
+
+A graphical desktop is required to interact with the JavaFX app. The demo mode is entirely in-memory and works without MySQL credentials; it seeds two explicitly synthetic fictional rows and allows saving further rows during that process. In MySQL mode, program choices and students load from the database. The save button remains disabled until registration number, first name, last name, valid-looking email, and program are provided. Duplicate identifiers are rejected by database uniqueness constraints.
+
+## Design and outcomes
+
+See [design and outcomes](docs/design-and-outcomes.md) for the layer map, event/thread flow, guided exercise and outcome mapping. Schema and safe configuration example are in `src/main/resources/db-schema.sql` and `.env.example`.

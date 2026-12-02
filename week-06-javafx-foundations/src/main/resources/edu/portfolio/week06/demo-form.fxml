@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<VBox alignment="CENTER" spacing="14.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.portfolio.week06.DemoFormController" styleClass="page">
+  <padding><Insets top="28.0" right="32.0" bottom="28.0" left="32.0" /></padding>
+  <Label text="FXML form" styleClass="title" />
+  <Label text="A separate view, controller, and event handler." wrapText="true" />
+  <TextField fx:id="nameField" promptText="Display name (synthetic demo input)" maxWidth="300.0" />
+  <TextField fx:id="noteField" promptText="Short note (not stored)" maxWidth="300.0" />
+  <Button text="Validate form" onAction="#handleSubmit" defaultButton="true" />
+  <Label fx:id="feedbackLabel" text="Enter both fields, then validate." wrapText="true" styleClass="feedback" />
+  <Label text="Local demonstration only · no network or persistence" wrapText="true" styleClass="caption" />
+</VBox>

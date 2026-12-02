@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.portfolio.week10.university.controller.MainController" style="-fx-font-family: 'Arial'; -fx-background-color: #f5f7fb;">
+  <left><VBox spacing="12" prefWidth="180" style="-fx-background-color: #18263b; -fx-padding: 22;">
+    <Label text="CAMPUS / ADMIN" style="-fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;" />
+    <Button text="Dashboard" onAction="#showDashboard" maxWidth="Infinity" />
+    <Button text="Students" onAction="#showStudents" maxWidth="Infinity" />
+    <Button text="Refresh" onAction="#refresh" maxWidth="Infinity" />
+    <Region VBox.vgrow="ALWAYS" />
+    <Label text="Week 10 · Capstone" style="-fx-text-fill: #bdc9d9;" />
+  </VBox></left>
+  <center><StackPane fx:id="contentPane" style="-fx-padding: 28;">
+    <VBox fx:id="dashboardPane" spacing="16">
+      <Label text="University dashboard" style="-fx-font-size: 27px; -fx-font-weight: bold; -fx-text-fill: #18263b;" />
+      <Label text="Operational snapshot" style="-fx-font-size: 14px; -fx-text-fill: #65748a;" />
+      <Label fx:id="dashboardCount" text="Loading student count…" style="-fx-font-size: 20px; -fx-padding: 22; -fx-background-color: white;" />
+      <Label fx:id="dashboardHeartbeat" text="Waiting for scheduled refresh…" style="-fx-padding: 16; -fx-background-color: white;" />
+    </VBox>
+    <VBox fx:id="studentsPane" spacing="14" visible="false" managed="false">
+      <Label text="Student management" style="-fx-font-size: 27px; -fx-font-weight: bold; -fx-text-fill: #18263b;" />
+      <GridPane hgap="10" vgap="8">
+        <TextField fx:id="registrationField" promptText="Registration number" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+        <TextField fx:id="firstNameField" promptText="First name" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+        <TextField fx:id="lastNameField" promptText="Last name" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+        <TextField fx:id="emailField" promptText="Email address" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+        <ComboBox fx:id="programChoice" promptText="Select program" prefWidth="210" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+        <Button fx:id="saveButton" text="Save student" onAction="#saveStudent" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+      </GridPane>
+      <TableView fx:id="studentTable" VBox.vgrow="ALWAYS">
+        <columns>
+          <TableColumn fx:id="registrationColumn" text="Registration" prefWidth="125" />
+          <TableColumn fx:id="firstNameColumn" text="First name" prefWidth="125" />
+          <TableColumn fx:id="lastNameColumn" text="Last name" prefWidth="125" />
+          <TableColumn fx:id="emailColumn" text="Email" prefWidth="200" />
+          <TableColumn fx:id="programColumn" text="Program" prefWidth="210" />
+        </columns>
+      </TableView>
+    </VBox>
+  </StackPane></center>
+  <bottom><Label fx:id="globalStatus" text="Ready" style="-fx-padding: 12 20; -fx-background-color: white; -fx-text-fill: #40536d;" /></bottom>
+</BorderPane>
