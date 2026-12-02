@@ -1,4 +1,4 @@
-Event-Driven Programming Portfolio
+Event Driven Programming Portfolio
 
 Hands on activities, guides, and Java projects covering Event-Driven Programming, the Observer Pattern, Swing, JavaFX, and a final Capstone app.
 
