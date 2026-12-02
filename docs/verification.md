@@ -30,6 +30,8 @@ Screenshots were captured from actual Swing/JavaFX processes launched in a virtu
 - Week 1: interactive Smart Home prototype and event-handling pitfalls demonstration, including safe worker-thread-to-EDT marshalling and observer cleanup.
 - Week 2: runnable deprecated Observer/Observable comparison.
 - Week 3: component/layout showcase and blocking-versus-SwingWorker EDT demonstration; check script compiles all module sources.
+- Week 10: bounded FIFO queue extracted into a reusable service, with unit tests for capacity, null rejection and FIFO order.
+- Portfolio: ISC license file added and linked from the root README.
 - Week 4: counter and live-search demonstrations.
 - Week 5: mini text editor with unsaved-change and overwrite confirmation.
 - Week 10: integrated bounded FIFO producer–consumer queue view with separate producer and consumer executors, plus unit tests for queue capacity and FIFO order.
