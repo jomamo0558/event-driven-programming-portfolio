@@ -31,9 +31,9 @@ Run all available automated checks from the repository root:
 ./scripts/check-all.sh
 ```
 
-This compiles/tests the plain Java weeks and runs the Maven test/package checks for JavaFX weeks. It does not imply that every GUI was manually exercised or that MySQL integration was run. See [verification status](docs/verification.md) for the actual recorded result and remaining limits. Runtime images in [`docs/evidence/`](docs/evidence/) are included only when captured from an actual application run in the virtual desktop; they are illustrative evidence, not proof of a learner’s local setup.
+This compiles/tests the plain Java weeks and runs the Maven test/package checks for JavaFX weeks. It does not imply that every GUI was manually exercised. Week 10 MySQL integration has a separate opt-in check, recorded with its exact scope and limits in [verification status](docs/verification.md). Runtime images in [`docs/evidence/`](docs/evidence/) are captured from actual application runs in the virtual desktop; they do not prove a learner’s local setup.
 
-Selected runtime captures: [Week 3 Swing portal](docs/evidence/week-03-student-portal.png), [Week 7 event propagation after a button click](docs/evidence/week-07-event-lab.png), and [Week 10 student registry in synthetic demo mode](docs/evidence/week-10-university-system.png).
+Selected runtime captures: [Week 3 Swing portal](docs/evidence/week-03-student-portal.png), [Week 7 event propagation after a button click](docs/evidence/week-07-event-lab.png), [Week 10 in-memory demo](docs/evidence/week-10-university-system.png), and [Week 10 sandbox MySQL run with synthetic seed data](docs/evidence/week-10-university-system-mysql-sandbox.png).
 
 ## Repository map
 

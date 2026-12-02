@@ -21,7 +21,11 @@ export UNIVERSITY_DB_PASSWORD='YOUR_LOCAL_PASSWORD'
 ./run.sh
 ```
 
+With those variables set, run `./integration-check.sh` to execute the opt-in MySQL integration test. It inserts and removes a uniquely named synthetic row. The script fails early when any database variable is missing; do not commit credentials. The repository's sandbox MySQL run is recorded in [`../../docs/verification.md`](../../docs/verification.md).
+
 A graphical desktop is required to interact with the JavaFX app. The demo mode is entirely in-memory and works without MySQL credentials; it seeds two explicitly synthetic fictional rows and allows saving further rows during that process. In MySQL mode, program choices and students load from the database. The save button remains disabled until registration number, first name, last name, valid-looking email, and program are provided. Duplicate identifiers are rejected by database uniqueness constraints.
+
+Runtime evidence is available for both modes: [in-memory demo](../../docs/evidence/week-10-university-system.png) and [sandbox MySQL run with synthetic seed data](../../docs/evidence/week-10-university-system-mysql-sandbox.png). These captures document this sandbox environment, not a local desktop or instructor acceptance test.
 
 ## Design and outcomes
 
