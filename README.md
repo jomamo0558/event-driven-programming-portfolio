@@ -6,9 +6,9 @@
 
 ## About this portfolio
 
-This repository contains my practical coursework and Java projects for the Event-Driven Programming unit. It brings together the weekly activities, explanations, demonstrations, and a final capstone project developed around the main concepts covered in the course.
+This repository contains my practical coursework and Java projects for the Event Driven Programming unit. It brings together the weekly activities, explanations, demonstrations, and a final capstone project developed around the main concepts covered in the course.
 
-The portfolio follows the progression from understanding events and event-driven programming to building interactive applications with Java Swing and JavaFX. It includes examples of event sources, listeners and handlers, the Observer pattern, GUI components, event propagation, observable properties and bindings, asynchronous tasks, and database-backed application design.
+The portfolio follows the progression from understanding events and event driven programming to building interactive applications with Java Swing and JavaFX. It includes examples of event sources, listeners and handlers, the Observer pattern, GUI components, event propagation, observable properties and bindings, asynchronous tasks, and database-backed application design.
 
 ## Portfolio contents
 
@@ -27,9 +27,9 @@ The portfolio follows the progression from understanding events and event-driven
 
 ## Final capstone project
 
-The University Management System uses JavaFX and Maven. It brings together FXML-based navigation, observable JavaFX properties, form validation, asynchronous save/load/count operations, a bounded producer–consumer event queue, scheduled dashboard updates and database access through a DAO interface.
+The University Management System uses JavaFX and Maven. It brings together FXML based navigation, observable JavaFX properties, form validation, asynchronous save/load/count operations, a bounded producer consumer event queue, scheduled dashboard updates and database access through a DAO interface.
 
-The project can be run in an in-memory demonstration mode without a database. MySQL persistence is also supported when a database is configured.
+The project can be run in an in memory demonstration mode without a database. MySQL persistence is also supported when a database is configured.
 
 ## Repository structure and course records
 
@@ -39,9 +39,7 @@ The project can be run in an in-memory demonstration mode without a database. My
 - [Learner completion guide](docs/learner-completion-guide.md) provides technical revision explanations and clearly identifies personal work that must be confirmed by the student.
 - [Outcome map](docs/outcome-map.md) connects course outcomes to implementation.
 - [Verification record](docs/verification.md) distinguishes automated checks, sandbox integration, screenshots and local acceptance work.
-- The evidence folder contains selected screenshots from actual application runs.
-- scripts/check-all.sh runs the available automated checks.
-- .github/workflows/ci.yml runs repository checks through GitHub Actions.
+
 
 ## Requirements and verification
 
@@ -53,11 +51,11 @@ Run the available automated checks from the repository root:
 ./scripts/check-all.sh
 ```
 
-The Week 10 MySQL integration check is separate and requires a configured database; the capstone also provides an in-memory demo mode. Automated checks do not replace local GUI interaction or instructor review.
+
 
 ## Academic use and attribution
 
-This repository organises practical work and supporting explanations for the Event-Driven Programming unit. Before submission, review the activity inventory, run the examples in your own environment, complete personal self-assessment prompts and add only authentic observations or screenshots.
+This repository organises practical work and supporting explanations for the Event Driven Programming unit. 
 
 **Author:** John Calvins Ogola Omamo  
 **License:** [ISC License](LICENSE) — Copyright (c) 2026 John Calvins Ogola Omamo
