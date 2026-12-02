@@ -1,22 +1,26 @@
 # Week-by-week outcome map
 
-This map follows the learning outcomes and practical activities in the supplied RBCS 7312 archive. The course packet sometimes describes a full activity sequence while a portfolio module presents one integrated demonstration of the same concepts; module READMEs note those choices. No external datasets were included in the packet. Any example records in this repository are synthetic.
+This map follows the learning outcomes and practical activities in the supplied RBCS 7312 archive. The course packet sometimes describes a full activity sequence while a portfolio module presents one integrated demonstration of the same concepts; module READMEs explain those choices. Any example records in this repository are synthetic.
 
 | Week | Outcomes represented | Primary implementation | Documentation and checks |
 |---|---|---|---|
-| 1 | Define event/source/listener/handler; compare procedural, functional and event-driven paradigms; explain the event loop/queue; map real-world systems | `week-01-event-driven-foundations/src/main/java/edu/portfolio/week01/` | `docs/event-map.md`, `docs/paradigms.md`, `docs/event-loop-and-queue.md`, `check.sh` |
-| 2 | Implement Observer; evaluate legacy Observer/Observable; create multi-observer notification; compare Java mechanisms | `week-02-observer-pattern/src/main/java/edu/portfolio/week02/` | `docs/design-and-outcomes.md`, `docs/legacy-limitations.md`, `docs/mechanism-comparison.md`, `check.sh` |
-| 3 | Build Swing window; use components/layout managers; follow EDT rule; present static UI | `week-03-swing-foundations/src/main/java/edu/portfolio/week03/swing/StudentPortal.java` | `docs/design-and-outcomes.md`, `check.sh` |
-| 4 | Use ActionListener styles; respond to component state changes; choose listener interfaces; build an interactive Swing program | `week-04-swing-event-handling/src/main/java/edu/portfolio/week04/swing/` | `docs/design-and-outcomes.md`, `check.sh` |
-| 5 | Use advanced components; render complex data; create dialogs/menus/toolbars; provide multi-pane navigation | `week-05-advanced-swing/src/main/java/edu/portfolio/week05/advancedswing/` | `docs/design-and-outcomes.md`, `docs/self-check.md`, `check.sh` |
-| 6 | Build JavaFX app; create programmatic and FXML layouts; explain JavaFX threading; structure a functional app | `week-06-javafx-foundations/src/main/java/edu/portfolio/week06/` and `src/main/resources/` | `docs/design-and-outcomes.md`, `check.sh` |
-| 7 | Handle action/key/mouse events; distinguish filters/handlers; implement drag/drop; create/fire custom events | `week-07-javafx-events/src/main/java/edu/portfolio/week07/events/` | `docs/design-and-outcomes.md`, `check.sh` |
-| 8 | Create property-backed observable model; add listeners; use one-/two-way bindings; build reactive UI | `week-08-javafx-bindings/src/main/java/edu/portfolio/week08/bindings/` | `docs/design-and-outcomes.md`, `check.sh` |
-| 9 | Identify blocking work; use Task/Service; update UI safely; report progress | `week-09-javafx-asynchronous/src/main/java/edu/portfolio/week09/asynchronous/` | `docs/design-and-outcomes.md`, `check.sh` |
-| 10 | Explain event-driven architecture; demonstrate producer/consumer and scheduled work; loosely coupled event communication | `week-10-university-management-system/src/main/java/edu/portfolio/week10/university/` plus `src/main/resources/db-schema.sql` | `docs/design-and-outcomes.md`, module README, `check.sh` |
+| 1 | Define event/source/listener/handler; compare programming paradigms; explain event loop/queue; map real-world systems; recognize event-handling mistakes | calculator, queue, debug and system packages in the Week 1 source tree | event map, paradigms, event-loop notes, Smart Home worksheet, self-assessment and check script |
+| 2 | Implement Observer; evaluate legacy Observer/Observable; refactor tight coupling; compare notification mechanisms | weather, refactor and comparison packages in the Week 2 source tree | design notes, legacy limitations, mechanism comparison, self-assessment and check script |
+| 3 | Build Swing windows; use components/layout managers; follow EDT rule; present static UI | StudentPortal.java and SwingFoundationsShowcase.java | design notes, Student Portal check and check script |
+| 4 | Use ActionListener styles; respond to component state changes; use DocumentListener; build interactive Swing programs | registration form, listener demo, CounterDemo.java and LiveSearchDemo.java | design notes and check script |
+| 5 | Use advanced components; render complex data; create dialogs/menus/toolbars; provide multi-pane navigation and text editing | AdvancedSwingExplorer.java and MiniTextEditor.java | design notes, self-check and check script |
+| 6 | Build JavaFX app; create programmatic and FXML layouts; explain JavaFX threading; structure a functional app | Week 6 JavaFX source and resources | design notes and check script |
+| 7 | Handle action/key/mouse events; distinguish filters/handlers; implement drag/drop; create/fire custom events | Week 7 JavaFX event source | design notes and check script |
+| 8 | Create property-backed observable model; add listeners; use one-/two-way bindings; build reactive UI | Week 8 JavaFX bindings source | design notes and check script |
+| 9 | Identify blocking work; use Task/Service; update UI safely; report progress | Week 9 JavaFX asynchronous source | design notes and check script |
+| 10 | Explain event-driven architecture; demonstrate producer/consumer and scheduled work; loosely coupled event communication | Week 10 University Management System source and database schema | design notes, module README and check script |
+
+## Activity-level review
+
+The [activity inventory](activity-inventory.md) lists lecturer activity areas and separates implementation already present from additional examples, personal responses and local evidence still needed. It should be used alongside weekly READMEs rather than treated as proof that every practical was personally completed.
 
 ## Scope notes
 
-The packet gives detailed separate exercise sequences, IDE instructions, reflection prompts and sometimes multiple implementation alternatives. The modules prioritize original, runnable demonstrations of the stated outcomes instead of reproducing the handouts. The capstone uses the supplied University Management System scenario; mock mode is available for tests without MySQL. Authentic local MySQL and desktop acceptance remain separate from automated checks.
+The packet includes detailed exercise sequences, IDE instructions, reflection prompts and sometimes multiple implementation alternatives. The portfolio uses integrated examples where appropriate, while the inventory calls out activities that need a separate example or personal completion. NetBeans, VS Code and Scene Builder instructions are alternative workflows unless the lecturer specifically asks for evidence from a particular tool.
 
-Before academic submission, compare each module against the instructor’s rubric, run the examples in your own environment, and add only your own observations in your own words.
+Before academic submission, compare the portfolio against the instructor’s marking rubric, run the examples in your own environment, and add only your own observations in your own words.
