@@ -25,7 +25,7 @@ See [the outcome map](docs/outcome-map.md) for the mapping from each week’s ob
 
 ## Requirements and verification
 
-Use JDK 21 (or another JDK compatible with the module’s Java 17 baseline) and Maven 3.8+. Swing and JavaFX windows need a graphical desktop. Maven may need internet access the first time it resolves dependencies. Week 10 can run in mock mode without MySQL; real database acceptance requires MySQL configured using environment variables described in its README. Never put real credentials in the repository.
+Use JDK 21 (or another JDK compatible with the module’s Java 17 baseline) and Maven 3.8+. Swing and JavaFX windows need a graphical desktop. Maven may need internet access the first time it resolves dependencies. Week 10 can run in mock mode without MySQL; real database acceptance requires MySQL configured using environment variables described in its README.
 
 Run all available automated checks from the repository root:
 
@@ -33,7 +33,7 @@ Run all available automated checks from the repository root:
 ./scripts/check-all.sh
 ```
 
-This compiles/tests the plain Java weeks and runs the Maven test/package checks for JavaFX weeks. It does not imply that every GUI was manually exercised. Week 10 MySQL integration has a separate opt-in check, recorded with its exact scope and limits in [verification status](docs/verification.md). Runtime images in [`docs/evidence/`](docs/evidence/) are captured from actual application runs in the virtual desktop; they do not prove a learner’s local setup.
+This compiles/tests the plain Java weeks and runs the Maven test/package checks for JavaFX weeks. Week 10 MySQL integration has a separate opt-in check, recorded with its exact scope and limits in [verification status](docs/verification.md). Runtime images in [`docs/evidence/`](docs/evidence/) are captured from actual application runs in the desktop.
 
 Selected runtime captures: [Week 3 Swing portal](docs/evidence/week-03-student-portal.png), [Week 7 event propagation after a button click](docs/evidence/week-07-event-lab.png), [Week 10 in-memory demo](docs/evidence/week-10-university-system.png), and [Week 10 sandbox MySQL run with synthetic seed data](docs/evidence/week-10-university-system-mysql-sandbox.png).
 
