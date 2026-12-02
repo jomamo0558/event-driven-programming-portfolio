@@ -45,11 +45,7 @@ The project can be run in an in memory demonstration mode without a database. My
 
 Most modules require JDK 17 or later. JavaFX modules use Maven 3.8+ to resolve dependencies. A graphical desktop is needed to open Swing and JavaFX windows.
 
-Run the available automated checks from the repository root:
 
-```sh
-./scripts/check-all.sh
-```
 
 
 
