@@ -17,3 +17,6 @@ Use these as prompts for your own notes; no learner answers or personal experien
 - [ ] I can explain the legacy API's key limitations and deprecation.
 - [ ] I can register multiple listeners, notify them, remove one, and test each behavior.
 - [ ] I can distinguish the four mechanisms and defend a context-appropriate choice.
+
+
+For concise technical revision explanations, see the [learner completion guide](../../docs/learner-completion-guide.md). Draw and label your own UML diagram where your lecturer requires a hand-drawn submission.

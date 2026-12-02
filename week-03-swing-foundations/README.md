@@ -1,40 +1,36 @@
 # Week 3 — Swing Foundations
 
-A small, self-contained Java Swing portfolio module: a polished **static Student Portal** mockup built from ordinary Swing components and nested layout managers. It follows the Week 3 activity’s header, six-item sidebar, welcome section, three academic/account stat cards, four update rows, and status footer. The screen is deliberately a visual prototype, not a functioning student information system.
+This module contains the static **Student Portal** mockup and a separate **Swing Foundations Showcase**. The showcase provides a component gallery and individual FlowLayout, BorderLayout, GridLayout and combined-layout examples. A dedicated EDT Responsiveness demo contrasts a deliberately blocking event handler with a SwingWorker repair.
 
-## Requirements
+## Requirements and run
 
-- JDK 17 or newer (`java` and `javac` on `PATH`). No external libraries or credentials are used.
-- A graphical desktop is required to open the application window. The automated check itself is headless and does not require a display.
-
-## Run
-
-From this folder:
+JDK 17 or newer. No external libraries or credentials are used. A graphical desktop is required.
 
 ```sh
 ./run.sh
-```
-
-Equivalent direct commands (from this folder):
-
-```sh
-mkdir -p out
-javac -d out src/main/java/edu/portfolio/week03/swing/StudentPortal.java
-java -cp out edu.portfolio.week03.swing.StudentPortal
-```
-
-The launcher prints an EDT confirmation after showing the window. Close the window to exit. `run.sh` compiles into a temporary directory and removes it on exit, so it does not leave build products in the project.
-
-## Automated check
-
-```sh
 ./check.sh
 ```
 
-The dependency-free check compiles the application and test to a temporary directory and runs the dashboard-construction test in headless mode. It checks EDT construction, the required dashboard content, the six-row navigation layout, and that buttons have no action listeners. It does not assert pixel-level appearance or test a live display server.
+To launch the component/layout showcase or EDT demonstration, compile the sources and run the selected class:
 
-## Scope and data
+```sh
+BUILD=$(mktemp -d)
+javac -d "$BUILD" src/main/java/edu/portfolio/week03/swing/*.java
+java -cp "$BUILD" edu.portfolio.week03.swing.SwingFoundationsShowcase
+java -cp "$BUILD" edu.portfolio.week03.swing.EdtResponsivenessDemo
+rm -rf "$BUILD"
+```
 
-All displayed names, amounts, academic metrics, and notification text are **synthetic sample data** for a design exercise; they do not describe a real student or university. The navigation and sign-out buttons are visual affordances only. There are no listeners, authentication, persistence, network calls, or real account data. Making these controls functional is intentionally deferred to a later event-handling lesson.
+## Automated check
 
-See [`docs/design-and-outcomes.md`](docs/design-and-outcomes.md) for design rationale, outcome mapping, and Swing threading notes.
+The check script compiles the module's production sources and Student Portal check, then runs the check headlessly. The check covers portal construction; it does not automate visual inspection of the showcase or EDT responsiveness demo.
+
+## Contents
+
+- StudentPortal.java — static student dashboard mockup.
+- SwingFoundationsShowcase.java — common component gallery and FlowLayout, BorderLayout, GridLayout and combined-layout examples.
+- EdtResponsivenessDemo.java — intentionally blocking EDT handler compared with a SwingWorker background task.
+- StudentPortalCheck.java — headless construction check.
+- docs/ — design rationale, outcome mapping and Swing threading notes.
+
+The portal uses synthetic sample data and intentionally leaves navigation buttons inactive for this foundations exercise. The blocking button in EdtResponsivenessDemo is deliberately bad teaching code; use the SwingWorker example for real applications. Run the applications locally and capture your own screenshots if required by the lecturer.
