@@ -2,6 +2,7 @@ package edu.portfolio.week10.university.controller;
 
 import edu.portfolio.week10.university.dao.UniversityDao;
 import edu.portfolio.week10.university.model.*;
+import edu.portfolio.week10.university.service.BoundedEventQueue;
 import javafx.application.Platform;
 import javafx.beans.binding.Bindings;
 import javafx.collections.FXCollections;
@@ -27,7 +28,7 @@ public final class MainController {
 
     private UniversityDao dao;
     private final ScheduledExecutorService scheduler=Executors.newSingleThreadScheduledExecutor(r->{Thread t=new Thread(r,"dashboard-heartbeat");t.setDaemon(true);return t;});
-    private final BlockingQueue<String> eventQueue = new ArrayBlockingQueue<>(8);
+    private final BoundedEventQueue eventQueue = new BoundedEventQueue(8);
     private final ExecutorService producerExecutor = Executors.newSingleThreadExecutor(r->{Thread t=new Thread(r,"event-producer");t.setDaemon(true);return t;});
     private final ExecutorService consumerExecutor = Executors.newSingleThreadExecutor(r->{Thread t=new Thread(r,"event-consumer");t.setDaemon(true);return t;});
     private final AtomicInteger eventSequence = new AtomicInteger();
@@ -130,7 +131,7 @@ public final class MainController {
         consumerExecutor.execute(()->{
             try{
                 while(!Thread.currentThread().isInterrupted()){
-                    String event=eventQueue.take();
+                    String event=eventQueue.consume();
                     Platform.runLater(()->{
                         eventQueueLog.appendText("Consumed: "+event+System.lineSeparator());
                         queueStatus.setText("Queue size: "+eventQueue.size()+" | Consumer processed an event");
@@ -147,7 +148,7 @@ public final class MainController {
                 for(int i=0;i<5;i++){
                     String event="Event #"+eventSequence.incrementAndGet()
                             +" produced at "+LocalTime.now().format(clock);
-                    eventQueue.put(event);
+                    eventQueue.publish(event);
                     Platform.runLater(()->queueStatus.setText(
                             "Queue size: "+eventQueue.size()+" | Producer submitted work"));
                     Thread.sleep(250);
