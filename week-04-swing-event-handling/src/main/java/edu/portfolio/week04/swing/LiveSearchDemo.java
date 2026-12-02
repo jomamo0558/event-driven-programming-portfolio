@@ -5,6 +5,7 @@ import javax.swing.event.DocumentEvent;
 import javax.swing.event.DocumentListener;
 import java.awt.*;
 import java.util.List;
+import java.util.Locale;
 
 /** Filters a list immediately as text is entered, using a DocumentListener. */
 public final class LiveSearchDemo {
@@ -25,9 +26,10 @@ public final class LiveSearchDemo {
             DefaultListModel<String> model = new DefaultListModel<>();
             JList<String> results = new JList<>(model);
             Runnable filter = () -> {
-                String query = search.getText().trim().toLowerCase();
+                String query = search.getText().trim().toLowerCase(Locale.ROOT);
                 model.clear();
-                ITEMS.stream().filter(item -> item.toLowerCase().contains(query))
+                ITEMS.stream()
+                        .filter(item -> item.toLowerCase(Locale.ROOT).contains(query))
                         .forEach(model::addElement);
             };
             search.getDocument().addDocumentListener(new DocumentListener() {
@@ -35,11 +37,15 @@ public final class LiveSearchDemo {
                 public void removeUpdate(DocumentEvent e) { filter.run(); }
                 public void changedUpdate(DocumentEvent e) { filter.run(); }
             });
-            frame.add(new JLabel("Search courses:"), BorderLayout.NORTH);
-            frame.add(search, BorderLayout.CENTER);
-            frame.add(new JScrollPane(results), BorderLayout.SOUTH);
+
+            JPanel searchPanel = new JPanel(new BorderLayout(6, 6));
+            searchPanel.setBorder(BorderFactory.createEmptyBorder(10, 10, 0, 10));
+            searchPanel.add(new JLabel("Search courses:"), BorderLayout.NORTH);
+            searchPanel.add(search, BorderLayout.CENTER);
+            frame.add(searchPanel, BorderLayout.NORTH);
+            frame.add(new JScrollPane(results), BorderLayout.CENTER);
             filter.run();
-            frame.setSize(380, 300);
+            frame.setSize(420, 320);
             frame.setLocationRelativeTo(null);
             frame.setVisible(true);
         });
