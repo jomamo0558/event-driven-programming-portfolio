@@ -22,10 +22,21 @@ public final class EventPitfallsDemo {
         JButton broken = new JButton("Button without a listener");
         JButton repaired = new JButton("Button with a listener");
         JButton background = new JButton("Update from background work");
+        JButton threadCheck = new JButton("Check thread and marshal UI update");
         JButton attach = new JButton("Attach observer");
         JButton detach = new JButton("Detach observer");
 
         repaired.addActionListener(e -> status.setText("Listener ran: button click received."));
+        threadCheck.addActionListener(e -> {
+            status.setText("Checking update thread...");
+            Thread worker = new Thread(() -> {
+                boolean onEdt = SwingUtilities.isEventDispatchThread();
+                SwingUtilities.invokeLater(() -> status.setText(
+                        "Worker thread was not the EDT (" + onEdt + "); UI update safely marshalled to EDT."));
+            }, "week1-thread-check");
+            worker.setDaemon(true);
+            worker.start();
+        });
         background.addActionListener(e -> {
             status.setText("Background task started...");
             new SwingWorker<String, Void>() {
@@ -54,7 +65,7 @@ public final class EventPitfallsDemo {
             }
         });
         buttons.add(new JLabel("The first button intentionally has no ActionListener."));
-        buttons.add(broken); buttons.add(repaired); buttons.add(background);
+        buttons.add(broken); buttons.add(repaired); buttons.add(background); buttons.add(threadCheck);
         buttons.add(attach); buttons.add(detach);
         JButton publish = new JButton("Publish message");
         publish.addActionListener(e -> changes.firePropertyChange("message", null, "hello"));
